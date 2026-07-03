@@ -1,0 +1,21 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse metadata (optional to keep, ignored here to keep repo clean)
+.settings/
+.classpath
+.project
+
+# VS Code
+.vscode/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Downloaded JDBC driver jars (re-download instead of committing)
+lib/*.jar
